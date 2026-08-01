@@ -1,0 +1,29 @@
+{
+  "projectWorkflow": {
+    "projectName": "sample",
+    "searchTerm": "sample",
+    "fileOperations": {
+      "targetFile": "844-200x150.jpg",
+      "tableRowIndex": 7,
+      "detachConfirmations": 2
+    },
+    "navigationSteps": [
+      "selectProject",
+      "viewAllProjects", 
+      "searchProject",
+      "accessTodo",
+      "manageFiles",
+      "performDetach"
+    ],
+    "navButtons": {
+      "toggleMenu": "Toggle navigation menu",
+      "todo": "To do"
+    },
+    "validations": {
+      "projectHeaderVisible": true,
+      "taskDetailsAccessible": true,
+      "fileAttachmentSuccess": true,
+      "fileDetachmentSuccess": true
+    }
+  }
+}

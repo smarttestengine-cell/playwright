@@ -1,0 +1,21 @@
+{
+  "projectTestData": {
+    "validProject": {
+      "namePrefix": "TS_Automation",
+      "description": "Created via API automation test",
+      "visibility": "private"
+    },
+    "validSite": {
+      "namePrefix": "Site_",
+      "description": "Site created via API automation test",
+      "pageTypeId": "html5",
+      "layoutId": "embedded-bootstrap5-layout",
+      "pageTypeName": "HTML 5",
+      "layoutTypeName": "Embedded 12 Column Bootstrap 5 Grid"
+    },
+    "invalidProject": {
+      "name": "",
+      "description": "Invalid project with empty name"
+    }
+  }
+}

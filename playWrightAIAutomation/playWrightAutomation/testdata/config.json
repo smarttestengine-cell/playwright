@@ -1,0 +1,55 @@
+{
+  "testConfig": {
+    "server": {
+      "baseURL": "https://example.com/studio/login/",
+      "os": "linux",
+      "usertype": "windows",
+      "location": "HYD",
+      "installType": "cloud",
+      "otdsEnabled": "true"
+    },
+    "loginCredentials": {
+      "username": "dummyuser",
+      "password": "DummyPassword123!"
+    },
+    "api": {
+      "projectEndpoint": "/wcm-service/service/projects",
+      "sitesEndpoint": "/wcm-service/service/projects/{projectName}/sites/{siteName}"
+    },
+    "project": {
+      "namePrefix": "TS_Automation",
+      "description": "Created via API automation test",
+      "visibility": "private"
+    },
+    "site": {
+      "namePrefix": "Site_",
+      "description": "Site created via API automation test",
+      "pageTypeId": "html5",
+      "layoutId": "embedded-bootstrap5-layout",
+      "pageTypeName": "HTML 5",
+      "layoutTypeName": "Embedded 12 Column Bootstrap 5 Grid",
+      "isPermalinkEnabled": false,
+      "isPageNameAndPath": false,
+      "isBrowserURL": true,
+      "domainTemplate": "https://www.{siteName}.example"
+    },
+    "templates": {
+      "filePathList": [
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/Home_Bootstrap5.template#Bootstrap 5",
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/About_Bootstrap5.template#Bootstrap 5",
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/Column-Layout_Starter_Bootstrap5.template#Bootstrap 5",
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/Location_Bootstrap5.template#Bootstrap 5"
+      ],
+      "metaTags": [
+        {
+          "metaTagName": "name",
+          "name": "viewport",
+          "metaTagContent": "content",
+          "content": "width=device-width, initial-scale=1.0, maximum-scale=1.0",
+          "siteMetaTag": true,
+          "templateMetaTag": false
+        }
+      ]
+    }
+  }
+}

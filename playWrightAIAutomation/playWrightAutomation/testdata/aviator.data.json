@@ -1,0 +1,9 @@
+{
+  "aviatorData": {
+    "sampleText": "This is a sample text",
+    "projectName": "proj-004",
+    "siteName": "site-proj-004-001-en",
+    "expectedWelcomeText": "What would you like to work on today?",
+    "welcomeAssertionMessage": "Welcome heading should display expected text"
+  }
+}

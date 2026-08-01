@@ -1,0 +1,40 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright test automation framework",
+  "type": "module",
+  "scripts": {
+    "test": "npm run allure:env && playwright test",
+    "send-report": "npx ts-node-esm utils/SendMail.ts",
+    "send-report:js": "node utils/sendMail.js",
+    "test:headed": "npm run allure:env && playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "allure:env": "node --import \"data:text/javascript,import { register } from 'node:module'; import { pathToFileURL } from 'node:url'; register('ts-node/esm', pathToFileURL('./'));\" scripts/generate-allure-environment.ts",
+    "allure:clean": "if exist test-results\\allure-results rmdir /s /q test-results\\allure-results",
+    "allure:history": "if exist test-results\\allure-report\\history (xcopy /E /I /Y test-results\\allure-report\\history test-results\\allure-results\\history)",
+    "allure:generate": "npx allure generate test-results\\allure-results --clean -o test-results\\allure-report --single-file || npx allure generate test-results\\allure-results --clean -o test-results\\allure-report",
+    "allure:open": "npx allure open test-results\\allure-report",
+    "allure:serve": "npx allure serve test-results\\allure-results",
+    "report": "npm run allure:history && npm run allure:generate && npm run allure:open",
+    "analyze:demo": "node --import \"data:text/javascript,import { register } from 'node:module'; import { pathToFileURL } from 'node:url'; register('ts-node/esm', pathToFileURL('./'));\" scripts/demo-failure-analysis.ts",
+    "analyze:compare": "node --import \"data:text/javascript,import { register } from 'node:module'; import { pathToFileURL } from 'node:url'; register('ts-node/esm', pathToFileURL('./'));\" scripts/compare-test-results.ts",
+    "overview:generate": "node scripts/generate-overview-report.cjs",
+    "emailable:generate": "node scripts/generate-emailable-report.cjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.0.3",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.0.0",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "latest": "^0.2.0",
+    "playwright": "^1.58.1",
+    "nodemailer": "^6.9.4",
+    "fast-xml-parser": "^4.0.13"
+  }
+}

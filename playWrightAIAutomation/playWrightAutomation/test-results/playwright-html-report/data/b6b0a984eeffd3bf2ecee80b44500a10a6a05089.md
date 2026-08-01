@@ -1,0 +1,775 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button "Toggle navigation menu" [ref=e7] [cursor=pointer]:
+        - img [ref=e8]
+      - generic [ref=e11]:
+        - img "OpenText" [ref=e12]
+        - heading "Web CMS Studio 26.2" [level=1] [ref=e15]:
+          - text: Web CMS
+          - generic [ref=e16]: Studio
+          - generic [ref=e17]: "26.2"
+      - generic [ref=e18]:
+        - button "sample" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: sample
+          - img [ref=e22]
+        - button "Select a site" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Select a site
+          - img [ref=e27]
+        - button "App Switcher" [ref=e29] [cursor=pointer]:
+          - img [ref=e30]
+        - button "Help" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+        - generic [ref=e40]: RO
+  - navigation "Home" [ref=e41]:
+    - navigation [ref=e42]:
+      - generic [ref=e43]:
+        - link [ref=e45] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e46]
+        - link "To do" [ref=e50] [cursor=pointer]:
+          - /url: "#todo"
+          - generic [ref=e51]: To do
+  - main [ref=e52]:
+    - main [ref=e54]:
+      - complementary "Aviator" [ref=e55]:
+        - button "Toggle Aviator panel" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - button "Filter" [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+            - button "Sort" [ref=e67] [cursor=pointer]:
+              - img [ref=e68]
+            - button "Sync" [ref=e70] [cursor=pointer]:
+              - img [ref=e71]
+          - heading "Todo" [level=2] [ref=e73]
+        - generic [ref=e74]:
+          - generic:
+            - generic:
+              - generic [ref=e75]:
+                - heading "Filters" [level=3] [ref=e76]
+                - button "Close" [ref=e78] [cursor=pointer]:
+                  - img [ref=e79]
+              - generic [ref=e81]:
+                - generic:
+                  - generic:
+                    - button "Tasks" [expanded] [ref=e82] [cursor=pointer]:
+                      - img [ref=e84]
+                      - generic [ref=e86]: Tasks
+                    - radiogroup "Tasks" [ref=e88]:
+                      - generic [ref=e90] [cursor=pointer]:
+                        - radio "All tasks" [checked] [ref=e91]
+                        - img [ref=e92]
+                        - generic [ref=e94]: All tasks
+                      - generic [ref=e96] [cursor=pointer]:
+                        - radio "My tasks" [ref=e97]
+                        - img [ref=e98]
+                        - generic [ref=e100]: My tasks
+                      - generic [ref=e102] [cursor=pointer]:
+                        - radio "Group tasks" [ref=e103]
+                        - img [ref=e104]
+                        - generic [ref=e106]: Group tasks
+                      - generic [ref=e108] [cursor=pointer]:
+                        - radio "My & group tasks" [ref=e109]
+                        - img [ref=e110]
+                        - generic [ref=e112]: My & group tasks
+          - region "Jobs list" [ref=e113]:
+            - generic [ref=e114]:
+              - tablist [ref=e115]:
+                - tab "Tasks" [selected] [ref=e116] [cursor=pointer]
+              - tabpanel "Tasks" [ref=e117]:
+                - button "Select task" [ref=e120] [cursor=pointer]:
+                  - generic [ref=e121]:
+                    - generic [ref=e122]:
+                      - img [ref=e124]
+                      - generic [ref=e126]: 03/02/26
+                    - generic [ref=e127]: "931"
+                    - heading "Review Files" [level=3] [ref=e128]
+                    - generic [ref=e130]: root
+          - region "Task details" [ref=e131]:
+            - generic [ref=e132]:
+              - generic [ref=e133]:
+                - generic [ref=e134]:
+                  - generic [ref=e135]:
+                    - img "Priority" [ref=e136]:
+                      - img [ref=e137]
+                    - heading "Review Files" [level=3] [ref=e139]
+                  - paragraph [ref=e140]: Review the job files and either approve them or return them to the author for revision with comments.
+                - generic [ref=e141]:
+                  - button "Approve Changes" [ref=e142] [cursor=pointer]:
+                    - generic [ref=e143]: Approve Changes
+                  - button "More options" [ref=e144] [cursor=pointer]:
+                    - img [ref=e145]
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - generic [ref=e149]: Project
+                  - generic [ref=e150]: sample
+                - generic [ref=e151]:
+                  - generic [ref=e152]: Task ID
+                  - generic [ref=e153]: "931"
+                - generic [ref=e154]:
+                  - generic [ref=e155]: Task type
+                  - generic [ref=e156]: usertask
+                - generic [ref=e157]:
+                  - generic [ref=e158]: Initiated date
+                  - generic [ref=e159]: 03/02/26, 11:09 AM
+                - generic [ref=e160]:
+                  - generic [ref=e161]: Due date
+                  - generic [ref=e162]: N/A
+                - generic [ref=e163]:
+                  - generic [ref=e164]: Priority
+                  - generic [ref=e165]: 2 medium
+                - generic [ref=e166]:
+                  - generic [ref=e167]: Owner
+                  - generic [ref=e168]: root
+            - generic [ref=e169]:
+              - heading "Attached files" [level=3] [ref=e171]
+              - generic [ref=e172]:
+                - button "Select file" [ref=e173] [cursor=pointer]:
+                  - img [ref=e174]
+                - button "Filter" [ref=e177] [cursor=pointer]:
+                  - img [ref=e178]
+              - table [ref=e180]:
+                - rowgroup [ref=e181]:
+                  - row "Select all File Name Last Modified Modified by" [ref=e182]:
+                    - columnheader "Select all" [ref=e183]:
+                      - checkbox "Select all" [ref=e185]
+                    - columnheader "File Name" [ref=e187]:
+                      - button "File Name" [ref=e188] [cursor=pointer]:
+                        - generic [ref=e190]: File Name
+                    - columnheader [ref=e191]
+                    - columnheader "Last Modified" [ref=e192]:
+                      - button "Last Modified" [ref=e193] [cursor=pointer]:
+                        - generic [ref=e195]:
+                          - text: Last Modified
+                          - img [ref=e196]
+                    - columnheader "Modified by" [ref=e198]:
+                      - button "Modified by" [ref=e199] [cursor=pointer]:
+                        - generic [ref=e201]: Modified by
+                - rowgroup [ref=e202]:
+                  - row "Select row a5.jpg 03/02/26, 10:26 AM root" [ref=e203]:
+                    - cell "Select row" [ref=e204]:
+                      - checkbox "Select row" [ref=e206]
+                    - cell "a5.jpg" [ref=e208]:
+                      - generic [ref=e209]:
+                        - img [ref=e210]
+                        - generic [ref=e214]: a5.jpg
+                    - cell [ref=e215]
+                    - cell "03/02/26, 10:26 AM" [ref=e216]
+                    - cell "root" [ref=e217]
+                  - row "Select row a6.jpg 03/02/26, 10:26 AM root" [ref=e218]:
+                    - cell "Select row" [ref=e219]:
+                      - checkbox "Select row" [ref=e221]
+                    - cell "a6.jpg" [ref=e223]:
+                      - generic [ref=e224]:
+                        - img [ref=e225]
+                        - generic [ref=e229]: a6.jpg
+                    - cell [ref=e230]
+                    - cell "03/02/26, 10:26 AM" [ref=e231]
+                    - cell "root" [ref=e232]
+                  - row "Select row a1.jpg 03/02/26, 10:21 AM root" [ref=e233]:
+                    - cell "Select row" [ref=e234]:
+                      - checkbox "Select row" [ref=e236]
+                    - cell "a1.jpg" [ref=e238]:
+                      - generic [ref=e239]:
+                        - img [ref=e240]
+                        - generic [ref=e244]: a1.jpg
+                    - cell [ref=e245]
+                    - cell "03/02/26, 10:21 AM" [ref=e246]
+                    - cell "root" [ref=e247]
+                  - row "Select row a2.jpg 03/02/26, 10:21 AM root" [ref=e248]:
+                    - cell "Select row" [ref=e249]:
+                      - checkbox "Select row" [ref=e251]
+                    - cell "a2.jpg" [ref=e253]:
+                      - generic [ref=e254]:
+                        - img [ref=e255]
+                        - generic [ref=e259]: a2.jpg
+                    - cell [ref=e260]
+                    - cell "03/02/26, 10:21 AM" [ref=e261]
+                    - cell "root" [ref=e262]
+                  - row "Select row a3.jpg 03/02/26, 10:21 AM root" [ref=e263]:
+                    - cell "Select row" [ref=e264]:
+                      - checkbox "Select row" [ref=e266]
+                    - cell "a3.jpg" [ref=e268]:
+                      - generic [ref=e269]:
+                        - img [ref=e270]
+                        - generic [ref=e274]: a3.jpg
+                    - cell [ref=e275]
+                    - cell "03/02/26, 10:21 AM" [ref=e276]
+                    - cell "root" [ref=e277]
+                  - row "Select row a4.jpg 03/02/26, 10:21 AM root" [ref=e278]:
+                    - cell "Select row" [ref=e279]:
+                      - checkbox "Select row" [ref=e281]
+                    - cell "a4.jpg" [ref=e283]:
+                      - generic [ref=e284]:
+                        - img [ref=e285]
+                        - generic [ref=e289]: a4.jpg
+                    - cell [ref=e290]
+                    - cell "03/02/26, 10:21 AM" [ref=e291]
+                    - cell "root" [ref=e292]
+                  - row "Select row e1.jpg 03/01/26, 5:31 PM root" [ref=e293]:
+                    - cell "Select row" [ref=e294]:
+                      - checkbox "Select row" [ref=e296]
+                    - cell "e1.jpg" [ref=e298]:
+                      - generic [ref=e299]:
+                        - img [ref=e300]
+                        - generic [ref=e304]: e1.jpg
+                    - cell [ref=e305]
+                    - cell "03/01/26, 5:31 PM" [ref=e306]
+                    - cell "root" [ref=e307]
+                  - row "Select row d6.jpg 03/01/26, 5:31 PM root" [ref=e308]:
+                    - cell "Select row" [ref=e309]:
+                      - checkbox "Select row" [ref=e311]
+                    - cell "d6.jpg" [ref=e313]:
+                      - generic [ref=e314]:
+                        - img [ref=e315]
+                        - generic [ref=e319]: d6.jpg
+                    - cell [ref=e320]
+                    - cell "03/01/26, 5:31 PM" [ref=e321]
+                    - cell "root" [ref=e322]
+                  - row "Select row d5.jpg 03/01/26, 5:31 PM root" [ref=e323]:
+                    - cell "Select row" [ref=e324]:
+                      - checkbox "Select row" [ref=e326]
+                    - cell "d5.jpg" [ref=e328]:
+                      - generic [ref=e329]:
+                        - img [ref=e330]
+                        - generic [ref=e334]: d5.jpg
+                    - cell [ref=e335]
+                    - cell "03/01/26, 5:31 PM" [ref=e336]
+                    - cell "root" [ref=e337]
+                  - row "Select row d4.jpg 03/01/26, 5:31 PM root" [ref=e338]:
+                    - cell "Select row" [ref=e339]:
+                      - checkbox "Select row" [ref=e341]
+                    - cell "d4.jpg" [ref=e343]:
+                      - generic [ref=e344]:
+                        - img [ref=e345]
+                        - generic [ref=e349]: d4.jpg
+                    - cell [ref=e350]
+                    - cell "03/01/26, 5:31 PM" [ref=e351]
+                    - cell "root" [ref=e352]
+                  - row "Select row d3.jpg 03/01/26, 5:31 PM root" [ref=e353]:
+                    - cell "Select row" [ref=e354]:
+                      - checkbox "Select row" [ref=e356]
+                    - cell "d3.jpg" [ref=e358]:
+                      - generic [ref=e359]:
+                        - img [ref=e360]
+                        - generic [ref=e364]: d3.jpg
+                    - cell [ref=e365]
+                    - cell "03/01/26, 5:31 PM" [ref=e366]
+                    - cell "root" [ref=e367]
+                  - row "Select row d2.jpg 03/01/26, 5:31 PM root" [ref=e368]:
+                    - cell "Select row" [ref=e369]:
+                      - checkbox "Select row" [ref=e371]
+                    - cell "d2.jpg" [ref=e373]:
+                      - generic [ref=e374]:
+                        - img [ref=e375]
+                        - generic [ref=e379]: d2.jpg
+                    - cell [ref=e380]
+                    - cell "03/01/26, 5:31 PM" [ref=e381]
+                    - cell "root" [ref=e382]
+                  - row "Select row d1.jpg 03/01/26, 5:31 PM root" [ref=e383]:
+                    - cell "Select row" [ref=e384]:
+                      - checkbox "Select row" [ref=e386]
+                    - cell "d1.jpg" [ref=e388]:
+                      - generic [ref=e389]:
+                        - img [ref=e390]
+                        - generic [ref=e394]: d1.jpg
+                    - cell [ref=e395]
+                    - cell "03/01/26, 5:31 PM" [ref=e396]
+                    - cell "root" [ref=e397]
+                  - row "Select row c6.jpg 03/01/26, 5:30 PM root" [ref=e398]:
+                    - cell "Select row" [ref=e399]:
+                      - checkbox "Select row" [ref=e401]
+                    - cell "c6.jpg" [ref=e403]:
+                      - generic [ref=e404]:
+                        - img [ref=e405]
+                        - generic [ref=e409]: c6.jpg
+                    - cell [ref=e410]
+                    - cell "03/01/26, 5:30 PM" [ref=e411]
+                    - cell "root" [ref=e412]
+                  - row "Select row c4.jpg 03/01/26, 5:30 PM root" [ref=e413]:
+                    - cell "Select row" [ref=e414]:
+                      - checkbox "Select row" [ref=e416]
+                    - cell "c4.jpg" [ref=e418]:
+                      - generic [ref=e419]:
+                        - img [ref=e420]
+                        - generic [ref=e424]: c4.jpg
+                    - cell [ref=e425]
+                    - cell "03/01/26, 5:30 PM" [ref=e426]
+                    - cell "root" [ref=e427]
+                  - row "Select row c5.jpg 03/01/26, 5:30 PM root" [ref=e428]:
+                    - cell "Select row" [ref=e429]:
+                      - checkbox "Select row" [ref=e431]
+                    - cell "c5.jpg" [ref=e433]:
+                      - generic [ref=e434]:
+                        - img [ref=e435]
+                        - generic [ref=e439]: c5.jpg
+                    - cell [ref=e440]
+                    - cell "03/01/26, 5:30 PM" [ref=e441]
+                    - cell "root" [ref=e442]
+                  - row "Select row c3.jpg 03/01/26, 5:30 PM root" [ref=e443]:
+                    - cell "Select row" [ref=e444]:
+                      - checkbox "Select row" [ref=e446]
+                    - cell "c3.jpg" [ref=e448]:
+                      - generic [ref=e449]:
+                        - img [ref=e450]
+                        - generic [ref=e454]: c3.jpg
+                    - cell [ref=e455]
+                    - cell "03/01/26, 5:30 PM" [ref=e456]
+                    - cell "root" [ref=e457]
+                  - row "Select row c2.jpg 03/01/26, 5:30 PM root" [ref=e458]:
+                    - cell "Select row" [ref=e459]:
+                      - checkbox "Select row" [ref=e461]
+                    - cell "c2.jpg" [ref=e463]:
+                      - generic [ref=e464]:
+                        - img [ref=e465]
+                        - generic [ref=e469]: c2.jpg
+                    - cell [ref=e470]
+                    - cell "03/01/26, 5:30 PM" [ref=e471]
+                    - cell "root" [ref=e472]
+                  - row "Select row c1.jpg 03/01/26, 5:30 PM root" [ref=e473]:
+                    - cell "Select row" [ref=e474]:
+                      - checkbox "Select row" [ref=e476]
+                    - cell "c1.jpg" [ref=e478]:
+                      - generic [ref=e479]:
+                        - img [ref=e480]
+                        - generic [ref=e484]: c1.jpg
+                    - cell [ref=e485]
+                    - cell "03/01/26, 5:30 PM" [ref=e486]
+                    - cell "root" [ref=e487]
+                  - row "Select row b6.jpg 03/01/26, 5:30 PM root" [ref=e488]:
+                    - cell "Select row" [ref=e489]:
+                      - checkbox "Select row" [ref=e491]
+                    - cell "b6.jpg" [ref=e493]:
+                      - generic [ref=e494]:
+                        - img [ref=e495]
+                        - generic [ref=e499]: b6.jpg
+                    - cell [ref=e500]
+                    - cell "03/01/26, 5:30 PM" [ref=e501]
+                    - cell "root" [ref=e502]
+                  - row "Select row b5.jpg 03/01/26, 5:30 PM root" [ref=e503]:
+                    - cell "Select row" [ref=e504]:
+                      - checkbox "Select row" [ref=e506]
+                    - cell "b5.jpg" [ref=e508]:
+                      - generic [ref=e509]:
+                        - img [ref=e510]
+                        - generic [ref=e514]: b5.jpg
+                    - cell [ref=e515]
+                    - cell "03/01/26, 5:30 PM" [ref=e516]
+                    - cell "root" [ref=e517]
+                  - row "Select row b4.jpg 03/01/26, 5:30 PM root" [ref=e518]:
+                    - cell "Select row" [ref=e519]:
+                      - checkbox "Select row" [ref=e521]
+                    - cell "b4.jpg" [ref=e523]:
+                      - generic [ref=e524]:
+                        - img [ref=e525]
+                        - generic [ref=e529]: b4.jpg
+                    - cell [ref=e530]
+                    - cell "03/01/26, 5:30 PM" [ref=e531]
+                    - cell "root" [ref=e532]
+                  - row "Select row b3.jpg 03/01/26, 5:30 PM root" [ref=e533]:
+                    - cell "Select row" [ref=e534]:
+                      - checkbox "Select row" [ref=e536]
+                    - cell "b3.jpg" [ref=e538]:
+                      - generic [ref=e539]:
+                        - img [ref=e540]
+                        - generic [ref=e544]: b3.jpg
+                    - cell [ref=e545]
+                    - cell "03/01/26, 5:30 PM" [ref=e546]
+                    - cell "root" [ref=e547]
+                  - row "Select row b2.jpg 03/01/26, 5:30 PM root" [ref=e548]:
+                    - cell "Select row" [ref=e549]:
+                      - checkbox "Select row" [ref=e551]
+                    - cell "b2.jpg" [ref=e553]:
+                      - generic [ref=e554]:
+                        - img [ref=e555]
+                        - generic [ref=e559]: b2.jpg
+                    - cell [ref=e560]
+                    - cell "03/01/26, 5:30 PM" [ref=e561]
+                    - cell "root" [ref=e562]
+                  - row "Select row b1.jpg 03/01/26, 5:30 PM root" [ref=e563]:
+                    - cell "Select row" [ref=e564]:
+                      - checkbox "Select row" [ref=e566]
+                    - cell "b1.jpg" [ref=e568]:
+                      - generic [ref=e569]:
+                        - img [ref=e570]
+                        - generic [ref=e574]: b1.jpg
+                    - cell [ref=e575]
+                    - cell "03/01/26, 5:30 PM" [ref=e576]
+                    - cell "root" [ref=e577]
+              - generic [ref=e578]:
+                - generic [ref=e579]:
+                  - button "25 per page" [ref=e581] [cursor=pointer]:
+                    - generic [ref=e582]: 25 per page
+                    - img [ref=e584]
+                  - list [ref=e588]:
+                    - listitem [ref=e589]:
+                      - button "Page 1" [ref=e590] [cursor=pointer]: "1"
+                  - generic [ref=e591]: 25 items
+                - button "Detach" [disabled] [ref=e593]:
+                  - generic [ref=e594]: Detach
+              - dialog "Select file" [ref=e596]:
+                - generic [ref=e597]:
+                  - heading "Select file Search folders Location navigation" [level=2] [ref=e600]:
+                    - generic [ref=e601]:
+                      - heading "Select file" [level=2] [ref=e603]
+                      - searchbox "Search folders" [active] [ref=e606]
+                    - navigation "Location navigation" [ref=e607]:
+                      - navigation [ref=e608]:
+                        - link "Home" [ref=e611] [cursor=pointer]:
+                          - /url: "#"
+                          - img [ref=e612]
+                  - generic [ref=e616]:
+                    - generic [ref=e617]:
+                      - button "Hide tree view" [pressed] [ref=e619] [cursor=pointer]:
+                        - img [ref=e620]
+                      - heading "Home" [level=3] [ref=e624]
+                    - generic [ref=e625]:
+                      - generic [ref=e627]:
+                        - generic [ref=e629]: Folder Name
+                        - tree [ref=e632]:
+                          - treeitem "Configurations" [ref=e633]:
+                            - generic [ref=e635] [cursor=pointer]:
+                              - img [ref=e638]
+                              - generic [ref=e641]:
+                                - img [ref=e643]
+                                - generic [ref=e645]: Configurations
+                          - treeitem "de" [ref=e646]:
+                            - generic [ref=e648] [cursor=pointer]:
+                              - img [ref=e651]
+                              - generic [ref=e654]:
+                                - img [ref=e656]
+                                - generic [ref=e658]: de
+                          - treeitem "fr" [ref=e659]:
+                            - generic [ref=e661] [cursor=pointer]:
+                              - img [ref=e664]
+                              - generic [ref=e667]:
+                                - img [ref=e669]
+                                - generic [ref=e671]: fr
+                          - treeitem "global-assets" [ref=e672]:
+                            - generic [ref=e674] [cursor=pointer]:
+                              - img [ref=e677]
+                              - generic [ref=e680]:
+                                - img [ref=e682]
+                                - generic [ref=e684]: global-assets
+                          - treeitem "iw" [ref=e685]:
+                            - generic [ref=e687] [cursor=pointer]:
+                              - img [ref=e690]
+                              - generic [ref=e693]:
+                                - img [ref=e695]
+                                - generic [ref=e697]: iw
+                          - treeitem "iwov-resources" [ref=e698]:
+                            - generic [ref=e700] [cursor=pointer]:
+                              - img [ref=e703]
+                              - generic [ref=e706]:
+                                - img [ref=e708]
+                                - generic [ref=e710]: iwov-resources
+                          - treeitem "ja_US" [ref=e711]:
+                            - generic [ref=e713] [cursor=pointer]:
+                              - img [ref=e716]
+                              - generic [ref=e719]:
+                                - img [ref=e721]
+                                - generic [ref=e723]: ja_US
+                          - treeitem "sites" [ref=e724]:
+                            - generic [ref=e726] [cursor=pointer]:
+                              - img [ref=e729]
+                              - generic [ref=e732]:
+                                - img [ref=e734]
+                                - generic [ref=e736]: sites
+                          - treeitem "templatedata" [ref=e737]:
+                            - generic [ref=e739] [cursor=pointer]:
+                              - img [ref=e742]
+                              - generic [ref=e745]:
+                                - img [ref=e747]
+                                - generic [ref=e749]: templatedata
+                      - table [ref=e751]:
+                        - rowgroup [ref=e752]:
+                          - row "Select all File Name Last modified Creation date" [ref=e753]:
+                            - columnheader "Select all" [ref=e754]:
+                              - checkbox "Select all" [ref=e756]
+                            - columnheader "File Name" [ref=e758]:
+                              - button "File Name" [ref=e759] [cursor=pointer]:
+                                - generic [ref=e761]:
+                                  - text: File Name
+                                  - img [ref=e762]
+                            - columnheader "Last modified" [ref=e764]:
+                              - button "Last modified" [ref=e765] [cursor=pointer]:
+                                - generic [ref=e767]: Last modified
+                            - columnheader "Creation date" [ref=e768]
+                        - rowgroup [ref=e769]:
+                          - 'row "File: a1.jpg" [ref=e770]':
+                            - cell "Select a1.jpg" [ref=e771]:
+                              - checkbox "Select a1.jpg" [ref=e773]
+                            - cell "a1.jpg" [ref=e775]:
+                              - generic [ref=e776]:
+                                - img [ref=e777]
+                                - generic [ref=e782]: a1.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e783]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e784]
+                          - 'row "File: a2.jpg" [ref=e785]':
+                            - cell "Select a2.jpg" [ref=e786]:
+                              - checkbox "Select a2.jpg" [ref=e788]
+                            - cell "a2.jpg" [ref=e790]:
+                              - generic [ref=e791]:
+                                - img [ref=e792]
+                                - generic [ref=e797]: a2.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e798]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e799]
+                          - 'row "File: a3.jpg" [ref=e800]':
+                            - cell "Select a3.jpg" [ref=e801]:
+                              - checkbox "Select a3.jpg" [ref=e803]
+                            - cell "a3.jpg" [ref=e805]:
+                              - generic [ref=e806]:
+                                - img [ref=e807]
+                                - generic [ref=e812]: a3.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e813]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e814]
+                          - 'row "File: a4.jpg" [ref=e815]':
+                            - cell "Select a4.jpg" [ref=e816]:
+                              - checkbox "Select a4.jpg" [ref=e818]
+                            - cell "a4.jpg" [ref=e820]:
+                              - generic [ref=e821]:
+                                - img [ref=e822]
+                                - generic [ref=e827]: a4.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e828]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e829]
+                          - 'row "File: a5.jpg" [ref=e830]':
+                            - cell "Select a5.jpg" [ref=e831]:
+                              - checkbox "Select a5.jpg" [ref=e833]
+                            - cell "a5.jpg" [ref=e835]:
+                              - generic [ref=e836]:
+                                - img [ref=e837]
+                                - generic [ref=e842]: a5.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e843]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e844]
+                          - 'row "File: a6.jpg" [ref=e845]':
+                            - cell "Select a6.jpg" [ref=e846]:
+                              - checkbox "Select a6.jpg" [ref=e848]
+                            - cell "a6.jpg" [ref=e850]:
+                              - generic [ref=e851]:
+                                - img [ref=e852]
+                                - generic [ref=e857]: a6.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e858]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e859]
+                          - 'row "File: b1.jpg" [ref=e860]':
+                            - cell "Select b1.jpg" [ref=e861]:
+                              - checkbox "Select b1.jpg" [ref=e863]
+                            - cell "b1.jpg" [ref=e865]:
+                              - generic [ref=e866]:
+                                - img [ref=e867]
+                                - generic [ref=e872]: b1.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e873]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e874]
+                          - 'row "File: b2.jpg" [ref=e875]':
+                            - cell "Select b2.jpg" [ref=e876]:
+                              - checkbox "Select b2.jpg" [ref=e878]
+                            - cell "b2.jpg" [ref=e880]:
+                              - generic [ref=e881]:
+                                - img [ref=e882]
+                                - generic [ref=e887]: b2.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e888]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e889]
+                          - 'row "File: b3.jpg" [ref=e890]':
+                            - cell "Select b3.jpg" [ref=e891]:
+                              - checkbox "Select b3.jpg" [ref=e893]
+                            - cell "b3.jpg" [ref=e895]:
+                              - generic [ref=e896]:
+                                - img [ref=e897]
+                                - generic [ref=e902]: b3.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e903]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e904]
+                          - 'row "File: b4.jpg" [ref=e905]':
+                            - cell "Select b4.jpg" [ref=e906]:
+                              - checkbox "Select b4.jpg" [ref=e908]
+                            - cell "b4.jpg" [ref=e910]:
+                              - generic [ref=e911]:
+                                - img [ref=e912]
+                                - generic [ref=e917]: b4.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e918]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e919]
+                          - 'row "File: b5.jpg" [ref=e920]':
+                            - cell "Select b5.jpg" [ref=e921]:
+                              - checkbox "Select b5.jpg" [ref=e923]
+                            - cell "b5.jpg" [ref=e925]:
+                              - generic [ref=e926]:
+                                - img [ref=e927]
+                                - generic [ref=e932]: b5.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e933]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e934]
+                          - 'row "File: b6.jpg" [ref=e935]':
+                            - cell "Select b6.jpg" [ref=e936]:
+                              - checkbox "Select b6.jpg" [ref=e938]
+                            - cell "b6.jpg" [ref=e940]:
+                              - generic [ref=e941]:
+                                - img [ref=e942]
+                                - generic [ref=e947]: b6.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e948]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e949]
+                          - 'row "File: c1.jpg" [ref=e950]':
+                            - cell "Select c1.jpg" [ref=e951]:
+                              - checkbox "Select c1.jpg" [ref=e953]
+                            - cell "c1.jpg" [ref=e955]:
+                              - generic [ref=e956]:
+                                - img [ref=e957]
+                                - generic [ref=e962]: c1.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e963]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e964]
+                          - 'row "File: c2.jpg" [ref=e965]':
+                            - cell "Select c2.jpg" [ref=e966]:
+                              - checkbox "Select c2.jpg" [ref=e968]
+                            - cell "c2.jpg" [ref=e970]:
+                              - generic [ref=e971]:
+                                - img [ref=e972]
+                                - generic [ref=e977]: c2.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e978]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e979]
+                          - 'row "File: c3.jpg" [ref=e980]':
+                            - cell "Select c3.jpg" [ref=e981]:
+                              - checkbox "Select c3.jpg" [ref=e983]
+                            - cell "c3.jpg" [ref=e985]:
+                              - generic [ref=e986]:
+                                - img [ref=e987]
+                                - generic [ref=e992]: c3.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e993]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e994]
+                          - 'row "File: c4.jpg" [ref=e995]':
+                            - cell "Select c4.jpg" [ref=e996]:
+                              - checkbox "Select c4.jpg" [ref=e998]
+                            - cell "c4.jpg" [ref=e1000]:
+                              - generic [ref=e1001]:
+                                - img [ref=e1002]
+                                - generic [ref=e1007]: c4.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e1008]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e1009]
+                          - 'row "File: c5.jpg" [ref=e1010]':
+                            - cell "Select c5.jpg" [ref=e1011]:
+                              - checkbox "Select c5.jpg" [ref=e1013]
+                            - cell "c5.jpg" [ref=e1015]:
+                              - generic [ref=e1016]:
+                                - img [ref=e1017]
+                                - generic [ref=e1022]: c5.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e1023]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e1024]
+                          - 'row "File: c6.jpg" [ref=e1025]':
+                            - cell "Select c6.jpg" [ref=e1026]:
+                              - checkbox "Select c6.jpg" [ref=e1028]
+                            - cell "c6.jpg" [ref=e1030]:
+                              - generic [ref=e1031]:
+                                - img [ref=e1032]
+                                - generic [ref=e1037]: c6.jpg
+                            - cell "Mar 1, 2026 5:30PM" [ref=e1038]
+                            - cell "Mar 1, 2026 5:30PM" [ref=e1039]
+                          - 'row "File: d1.jpg" [ref=e1040]':
+                            - cell "Select d1.jpg" [ref=e1041]:
+                              - checkbox "Select d1.jpg" [ref=e1043]
+                            - cell "d1.jpg" [ref=e1045]:
+                              - generic [ref=e1046]:
+                                - img [ref=e1047]
+                                - generic [ref=e1052]: d1.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1053]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1054]
+                          - 'row "File: d2.jpg" [ref=e1055]':
+                            - cell "Select d2.jpg" [ref=e1056]:
+                              - checkbox "Select d2.jpg" [ref=e1058]
+                            - cell "d2.jpg" [ref=e1060]:
+                              - generic [ref=e1061]:
+                                - img [ref=e1062]
+                                - generic [ref=e1067]: d2.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1068]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1069]
+                          - 'row "File: d3.jpg" [ref=e1070]':
+                            - cell "Select d3.jpg" [ref=e1071]:
+                              - checkbox "Select d3.jpg" [ref=e1073]
+                            - cell "d3.jpg" [ref=e1075]:
+                              - generic [ref=e1076]:
+                                - img [ref=e1077]
+                                - generic [ref=e1082]: d3.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1083]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1084]
+                          - 'row "File: d4.jpg" [ref=e1085]':
+                            - cell "Select d4.jpg" [ref=e1086]:
+                              - checkbox "Select d4.jpg" [ref=e1088]
+                            - cell "d4.jpg" [ref=e1090]:
+                              - generic [ref=e1091]:
+                                - img [ref=e1092]
+                                - generic [ref=e1097]: d4.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1098]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1099]
+                          - 'row "File: d5.jpg" [ref=e1100]':
+                            - cell "Select d5.jpg" [ref=e1101]:
+                              - checkbox "Select d5.jpg" [ref=e1103]
+                            - cell "d5.jpg" [ref=e1105]:
+                              - generic [ref=e1106]:
+                                - img [ref=e1107]
+                                - generic [ref=e1112]: d5.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1113]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1114]
+                          - 'row "File: d6.jpg" [ref=e1115]':
+                            - cell "Select d6.jpg" [ref=e1116]:
+                              - checkbox "Select d6.jpg" [ref=e1118]
+                            - cell "d6.jpg" [ref=e1120]:
+                              - generic [ref=e1121]:
+                                - img [ref=e1122]
+                                - generic [ref=e1127]: d6.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1128]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1129]
+                          - 'row "File: e1.jpg" [ref=e1130]':
+                            - cell "Select e1.jpg" [ref=e1131]:
+                              - checkbox "Select e1.jpg" [ref=e1133]
+                            - cell "e1.jpg" [ref=e1135]:
+                              - generic [ref=e1136]:
+                                - img [ref=e1137]
+                                - generic [ref=e1142]: e1.jpg
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1143]
+                            - cell "Mar 1, 2026 5:31PM" [ref=e1144]
+                    - generic [ref=e1146]:
+                      - button "25 per page" [ref=e1148] [cursor=pointer]:
+                        - generic [ref=e1149]: 25 per page
+                        - img [ref=e1151]
+                      - list [ref=e1155]:
+                        - listitem [ref=e1156]:
+                          - button "Page 1" [ref=e1157] [cursor=pointer]: "1"
+                        - listitem [ref=e1158]:
+                          - button "Page 2" [ref=e1159] [cursor=pointer]: "2"
+                        - listitem [ref=e1160]:
+                          - button "Next page" [ref=e1161] [cursor=pointer]:
+                            - img [ref=e1162]
+                        - listitem [ref=e1164]:
+                          - button "Last page" [ref=e1165] [cursor=pointer]:
+                            - img [ref=e1166]
+                      - generic [ref=e1168]: 34 items
+                  - generic [ref=e1169]:
+                    - button "Add" [disabled] [ref=e1170] [cursor=pointer]:
+                      - generic [ref=e1171]: Add
+                    - button "Cancel" [ref=e1172] [cursor=pointer]:
+                      - generic [ref=e1173]: Cancel
+            - generic [ref=e1175]:
+              - heading "Task Comments" [level=3] [ref=e1176]
+              - generic [ref=e1177]:
+                - generic [ref=e1178]:
+                  - text: Task Comments
+                  - textbox "Task Comments" [ref=e1179]:
+                    - /placeholder: Write here...
+                - button "Comment" [disabled] [ref=e1180] [cursor=pointer]:
+                  - generic [ref=e1181]: Comment
+              - generic [ref=e1182]:
+                - generic [ref=e1183]:
+                  - generic [ref=e1184]:
+                    - generic [ref=e1185]: R
+                    - generic [ref=e1186]: root
+                    - generic [ref=e1187]: 03/02/26, 11:09 AM
+                  - paragraph [ref=e1189]: "Successfully completed task: Review Notification Email"
+                - generic [ref=e1190]:
+                  - generic [ref=e1191]:
+                    - generic [ref=e1192]: R
+                    - generic [ref=e1193]: root
+                    - generic [ref=e1194]: 03/02/26, 11:09 AM
+                  - paragraph [ref=e1196]: "Successfully completed task: Deploy Files"
+              - button "Show more" [ref=e1197] [cursor=pointer]:
+                - generic [ref=e1198]: Show more
+```

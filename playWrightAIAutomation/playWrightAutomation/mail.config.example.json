@@ -1,0 +1,11 @@
+{
+  "SMTP_HOST": "smtp.example.com",
+  "SMTP_PORT": 25,
+  "SMTP_SECURE": false,
+  "SMTP_USER": "",
+  "SMTP_PASS": "",
+  "FROM": "dummy@example.com",
+  "TO": "dummy@example.com",
+  "ATTACHMENT": "CMS_Report/index.html",
+  "DEFAULT_EMAIL_SUFFIX": "example.com"
+}

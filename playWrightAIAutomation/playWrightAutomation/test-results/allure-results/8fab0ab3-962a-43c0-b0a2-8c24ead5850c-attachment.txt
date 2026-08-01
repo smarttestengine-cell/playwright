@@ -1,0 +1,23 @@
+[2026-03-03T10:26:56.009Z] [INFO] OTDS ENABLED/DISABLED:: true
+[2026-03-03T10:26:56.009Z] [INFO] usertype = windows
+[2026-03-03T10:26:56.009Z] [INFO] Using credentials from environment variables
+[2026-03-03T10:26:56.009Z] [INFO] ____TEAMSITE LOGIN____
+[2026-03-03T10:26:58.073Z] [INFO] Current URL: https://10.96.38.67/studio/login/
+[2026-03-03T10:26:58.155Z] [INFO] TeamSite Username entered: root
+[2026-03-03T10:26:58.190Z] [INFO] TeamSite Password entered: Password1!
+[2026-03-03T10:26:59.215Z] [INFO] Login form submitted
+[2026-03-03T10:27:02.260Z] [INFO] Login completed, current URL: https://10.96.38.67/studio/
+[2026-03-03T10:27:02.320Z] [INFO] Login completed successfully
+[2026-03-03T10:27:02.320Z] [INFO] Authentication completed for shared session
+[2026-03-03T10:27:02.543Z] [INFO] Opening project selector menu
+[2026-03-03T10:27:02.674Z] [INFO] Accessing all projects view
+[2026-03-03T10:27:02.758Z] [INFO] Project selector navigation completed successfully
+[2026-03-03T10:27:02.759Z] [INFO] Selecting sample project from projects listing
+[2026-03-03T10:27:03.686Z] [INFO] Performing project search verification
+[2026-03-03T10:27:03.795Z] [INFO] Confirming project selection after search
+[2026-03-03T10:27:04.706Z] [INFO] Project navigation and search workflow completed successfully
+[2026-03-03T10:27:04.707Z] [INFO] Accessing navigation menu
+[2026-03-03T10:27:04.786Z] [INFO] Opening todo section
+[2026-03-03T10:27:05.260Z] [INFO] Validating todo interface accessibility
+[2026-03-03T10:27:06.187Z] [INFO] Initiating file selection process
+[2026-03-03T10:27:43.233Z] [INFO] Browser session cleanup completed

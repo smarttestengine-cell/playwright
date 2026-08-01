@@ -1,0 +1,13 @@
+{
+  "navigationData": {
+    "todoText": "Todo",
+    "pagesText": "Pages",
+    "projectName": "Demo1",
+    "siteName": "test",
+    "assertionMessages": {
+      "todoVisible": "Todo section should contain expected text",
+      "pagesVisible": "Pages section should contain expected text",
+      "projectSearchResult": "Project should appear in search results with correct name"
+    }
+  }
+}

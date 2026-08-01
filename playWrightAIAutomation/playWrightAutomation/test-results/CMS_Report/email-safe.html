@@ -1,0 +1,94 @@
+
+<!doctype html>
+<html>
+<head>
+  <base href="https://10.96.38.67/studio/login/" />
+<meta charset="utf-8">
+<title>WebCMS Automation Report</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111827;padding:24px}
+h1{font-size:26px;margin-bottom:6px}
+.meta{font-size:13px;color:#374151;margin-bottom:14px}
+.cards{width:100%;display:table;border-spacing:8px;margin:16px 0}
+.card{display:table-cell;border:1px solid #d1d5db;padding:12px;text-align:center;font-size:13px}
+.pass{background:#ecfdf5;color:#065f46}
+.fail{background:#fef2f2;color:#7f1d1d}
+.skip{background:#fffbeb;color:#92400e}
+.info{background:#eff6ff;color:#1e3a8a}
+.pass-100{background:#00D9B1;color:#004d40}
+.pass-75{background:#FFD93D;color:#7c6f00}
+.pass-low{background:#FF6B6B;color:#7f0000}
+.num{font-size:28px;font-weight:800;margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{border:1px solid #d1d5db;padding:10px;text-align:left;font-size:15px}
+th{background:#f3f4f6}
+.pass-pct{font-size:20px;font-weight:800;color:#7f1d1d}
+tr.pass{background:#ecfdf5}
+tr.fail{background:#fef2f2}
+tr.pass-100{background:#00D9B1 !important;color:#004d40;font-weight:600}
+tr.pass-75{background:#FFD93D !important;color:#7c6f00;font-weight:600}
+tr.pass-low{background:#FF6B6B !important;color:#7f0000;font-weight:600}
+footer{margin-top:20px;font-size:12px;color:#6b7280}
+.badge{padding:4px 10px;border-radius:12px;font-weight:700;font-size:12px}
+.badge-red{background:#fecaca;color:#7f1d1d}
+</style>
+</head>
+
+<body>
+
+<h1>WEBCMS Automation Report</h1>
+<div class="meta">
+  Job: Playwright_Automation <br>
+  Build: #1 <br>
+  Executed: file (tests/wcms_sample_project_workflow_8271.spec.ts)
+</div>
+
+<p>
+Hi Team,<br><br>
+This is an automated notification regarding the recent Jenkins build.
+Below is a high-level summary of the test execution.
+</p>
+
+  <div class="cards">
+  <div class="card pass">Passed<div class="num">0</div></div>
+  <div class="card fail">Failed<div class="num">0</div></div>
+  <div class="card skip">Skipped<div class="num">1</div></div>
+  <div class="card info">Total<div class="num">1</div></div>
+  <div class="card info">Modules<div class="num">1</div></div>
+  <div class="card fail">Pass %<div class="num">0.0%</div></div>
+  <div class="card info">Duration<div class="num">0m 40s</div></div>
+</div>
+
+<section><h2>Environment</h2>
+    <table>
+      <tr><th>Base</th><td>https://10.96.38.67/studio/login/#/noproject</td></tr>
+    </table></section>
+
+<section><h2>Module Summary</h2><table style="width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed;word-wrap:break-word;">
+    <tr>
+      <th style="padding:6px;border:1px solid #d1d5db;font-size:13px;text-align:left">Module</th><th style="padding:6px;border:1px solid #d1d5db">Passed</th><th style="padding:6px;border:1px solid #d1d5db">Failed</th><th style="padding:6px;border:1px solid #d1d5db">Skipped</th><th style="padding:6px;border:1px solid #d1d5db">Total</th><th style="padding:6px;border:1px solid #d1d5db">Pass %</th>
+    </tr>
+        <tr style="background:#FF6B6B;color:#7f0000;font-weight:600">
+          <td style="padding:10px;border:1px solid #d1d5db">wcms_sample_project_workflow_8271.spec.ts</td>
+          <td style="padding:10px;border:1px solid #d1d5db">0</td>
+          <td style="padding:10px;border:1px solid #d1d5db">0</td>
+          <td style="padding:10px;border:1px solid #d1d5db">1</td>
+          <td style="padding:10px;border:1px solid #d1d5db">1</td>
+          <td style="padding:10px;border:1px solid #d1d5db">0.0%</td>
+        </tr>
+        <tr>
+      <th style="padding:6px;border:1px solid #d1d5db">Total</th>
+      <td style="padding:6px;border:1px solid #d1d5db">0</td>
+      <td style="padding:6px;border:1px solid #d1d5db">0</td>
+      <td style="padding:6px;border:1px solid #d1d5db">1</td>
+      <td style="padding:6px;border:1px solid #d1d5db">1</td>
+      <td style="padding:6px;border:1px solid #d1d5db">0.0%</td>
+    </tr>
+  </table></section>
+
+<footer>
+The detailed execution report, including module-wise results and environment details, is attached.
+</footer>
+
+</body>
+</html>

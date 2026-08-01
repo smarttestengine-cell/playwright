@@ -1,0 +1,76 @@
+{
+  "apiTestData": {
+    "project": {
+      "namePrefix": "TS_Automation",
+      "description": "Created via API automation test",
+      "group": "iwEveryone",
+      "store": "default",
+      "visibility": "private"
+    },
+    "site": {
+      "namePrefix": "Site_",
+      "description": "Site created via API automation test",
+      "pageTypeId": "html5",
+      "layoutId": "embedded-bootstrap5-layout",
+      "pageTypeName": "HTML 5",
+      "layoutTypeName": "Embedded 12 Column Bootstrap 5 Grid",
+      "domainTemplate": "https://www.{siteName}.com",
+      "applicationType": "java",
+      "isPermalinkEnabled": false,
+      "isPageNameAndPath": false,
+      "isBrowserURL": true
+    },
+    "expectedMessages": {
+      "projectCreated": "Project created successfully",
+      "siteCreated": "Site created successfully",
+      "validationError": "Validation failed",
+      "projectExists": "Project already exists",
+      "siteExists": "Site already exists",
+      "unauthorized": "Unauthorized access",
+      "invalidRequest": "Invalid request parameters"
+    },
+    "expectedStatusCodes": {
+      "success": 200,
+      "created": 201,
+      "badRequest": 400,
+      "unauthorized": 401,
+      "forbidden": 403,
+      "notFound": 404,
+      "conflict": 409,
+      "serverError": 500
+    },
+    "templates": {
+      "defaultTemplates": [
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/Home_Bootstrap5.template#Bootstrap 5",
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/About_Bootstrap5.template#Bootstrap 5",
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/Column-Layout_Starter_Bootstrap5.template#Bootstrap 5",
+        "//iwserver/default/main/StudioGlobal/WORKAREA/default/sites/globalsite/templates/Location_Bootstrap5.template#Bootstrap 5"
+      ]
+    },
+    "assertionMessages": {
+      "projectCreated": "Project should be created successfully",
+      "siteCreated": "Site should be created successfully",
+      "validResponseReceived": "Valid API response should be received",
+      "correctStatusCode": "Response should have correct status code",
+      "projectNameMatches": "Project name should match the created project",
+      "siteNameMatches": "Site name should match the created site"
+    }
+  },
+  "dashboardData": {
+    "expectedWelcomeText": "Welcome to Dashboard",
+    "expectedHeadingText": "Dashboard",
+    "expectedProjectListHeading": "Recent Projects",
+    "expectedSiteListHeading": "Your Sites",
+    "assertionMessages": {
+      "welcomeVisible": "Welcome message should be visible",
+      "headingMatches": "Dashboard heading should match expected text",
+      "projectListVisible": "Project list should be visible",
+      "siteListVisible": "Site list should be visible"
+    },
+    "expectedUrls": {
+      "dashboard": "/dashboard",
+      "projects": "/projects",
+      "sites": "/sites"
+    }
+  }
+}

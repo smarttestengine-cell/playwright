@@ -1,0 +1,191 @@
+{
+    "value": "0",
+    "rootUserName": "dummyuser",
+    "root": {
+        "rootUsername": "dummyuser",
+        "US": {
+            "password": "DummyPassword123!"
+        },
+        "HYD": {
+            "password": "DummyPassword123!"
+        },
+        "common": {
+            "password": "DummyPassword123!"
+        },
+        "AUTODEPLOY": {
+            "password": "DummyPassword123!"
+        },
+        "windows": {
+            "user": "dummyadmin"
+        }
+    },
+    "os": {
+        "master": {
+            "user": "dummymaster",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Master"
+        },
+        "admin": {
+            "user": "dummyadmin",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Admin"
+        },
+        "reviewer": {
+            "user": "dummyreviewer",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Reviewer"
+        },
+        "author": {
+            "user": "dummyauthor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Author"
+        },
+        "editor": {
+            "user": "dummyeditor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Editor"
+        },
+        "bad": {
+            "user": "dummybad",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Bad"
+        },
+        "tester": {
+            "user": "dummytester",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Tester"
+        },
+        "ugly": {
+            "user": "dummyugly",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Ugly"
+        }
+    },
+    "windows": {
+        "master": {
+            "user": "dummyunitmaster",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Unit Master"
+        },
+        "admin": {
+            "user": "dummyunitadmin",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Unit Admin"
+        },
+        "reviewer": {
+            "user": "dummyunitreviewer",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Unit Reviewer"
+        },
+        "author": {
+            "user": "dummyunitauthor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Unit Author"
+        },
+        "editor": {
+            "user": "dummyuniteditor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Unit Editor"
+        },
+        "bad": {
+          "user": "dummyunitbad",
+          "password": "DummyPassword123!",
+          "displayname": "Dummy Unit Bad"
+        },
+        "tester": {
+            "user": "dummyunittester",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy Unit Tester"
+        },
+        "ugly": {
+          "user": "dummyunitugly",
+          "password": "DummyPassword123!",
+          "displayname": "Dummy Unit Ugly"
+        }
+    },
+    "ldap": {
+        "master": {
+            "user": "dummyladpmaster",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Master"
+        },
+        "admin": {
+            "user": "dummyladpadmin",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Admin"
+        },
+        "reviewer": {
+            "user": "dummyladpreviewer",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Reviewer"
+        },
+        "author": {
+            "user": "dummyladpauthor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Author"
+        },
+        "editor": {
+            "user": "dummyladpeditor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Editor"
+        },
+        "bad": {
+            "user": "dummyladpbad",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Bad"
+        },
+        "ugly": {
+            "user": "dummyladpugly",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy LDAP Ugly"
+        }
+    },
+    "otds": {
+        "master": {
+            "user": "dummyotdsmaster",
+            "password": "DummyPassword123!",
+            "displayname": "dummyotdsmaster"
+        },
+        "admin": {
+            "user": "dummyotdsadmin",
+            "password": "DummyPassword123!",
+            "displayname": "dummyotdsadmin"
+        },
+        "reviewer": {
+            "user": "dummyotdsreviewer",
+            "password": "DummyPassword123!",
+            "displayname": "dummyotdsreviewer"
+        },
+        "author": {
+            "user": "dummyotdsauthor",
+            "password": "DummyPassword123!",
+            "displayname": "dummyotdsauthor"
+        },
+        "editor": {
+            "user": "dummyotdseditor",
+            "password": "DummyPassword123!",
+            "displayname": "Dummy OTDS Editor"
+        },
+        "bad": {
+            "user": "dummyotdsbad",
+            "password": "DummyPassword123!",
+            "displayname": "dummyotdsbad"
+        },
+        "master1": {
+            "user": "dummyuser@example.com",
+            "password": "DummyPassword123!"
+        }
+    },
+    "google": {
+        "admin": {
+            "user": "dummy.admin@example.com",
+            "password": "DummyPassword123!",
+            "recoveryemail": "dummy.content@example.com"
+        },
+        "content": {
+            "user": "dummy.content@example.com",
+            "password": "DummyPassword123!",
+            "recoveryemail": "dummy.admin@example.com"
+        }
+    }
+}
