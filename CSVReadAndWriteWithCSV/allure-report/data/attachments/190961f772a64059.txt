@@ -1,0 +1,12 @@
+Loading URL: https://www.epexspot.com/en/market-results?market_area=GB&auction=&delivery_date=2026-04-02&underlying_year=&modality=Continuous&sub_modality=&technology=&data_mode=table&period=&production_period=&product=30
+✓ Table found with selector: table
+Extracting table data...
+Found 74 rows
+Row 0 has insufficient cells (0), skipping
+Row 1 has insufficient cells (0), skipping
+✓ Successfully extracted 72 data rows
+Extracted 72 rows
+✓ Deleted existing file: data-output.csv
+✓ Successfully wrote 72 rows to data-output.csv
+✓ File size: 1472 bytes
+✓ Test completed successfully

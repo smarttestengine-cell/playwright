@@ -1,0 +1,16 @@
+{
+  "name": "playwright-advanced-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "allure:generate": "allure generate ./allure-results --clean",
+    "allure:open": "allure open ./allure-report"
+  },
+  "dependencies": {
+    "csv-writer": "^1.6.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "allure-playwright": "^2.0.0"
+  }
+}
